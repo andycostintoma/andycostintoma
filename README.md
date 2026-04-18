@@ -10,6 +10,7 @@ I design service boundaries, build backend APIs, model domain-heavy workflows, a
 - gRPC and typed service-to-service APIs
 - distributed systems and integration-heavy workflows
 - platform-adjacent backend engineering
+- remote-first backend roles
 
 ## Selected Public Proof
 
